@@ -1,0 +1,1 @@
+Interested in contributing to Dorothy? Thanks for your interest. Please familiarize yourself with the [contribution guide](CONTRIBUTING.md).
