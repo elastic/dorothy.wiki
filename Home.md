@@ -1,6 +1,6 @@
 # Dorothy
 
-![Dorothy](https://github.com/elastic/dorothy/blob/tap-heels-together/.github/images/github-header-dorothy-1500x454.png)
+![Dorothy](https://github.com/elastic/dorothy/blob/main/.github/images/github-header-dorothy-1500x454.png)
 
 ![Supported Python Versions](https://img.shields.io/badge/Supported%20Python%20Versions-3.7%2B-yellow)
 ![Python package](https://github.com/elastic/dorothy/workflows/Python%20package/badge.svg)
