@@ -1,5 +1,3 @@
-# Installation
-
 You can install the latest release of [Dorothy](https://pypi.org/project/dorothy/) from [PyPI](https://pypi.org/). Alternatively, to use the latest features, you can clone the [GitHub repo](https://github.com/elastic/dorothy) and run Dorothy as a Python module.
 
 Although not required, consider installing Dorothy in a virtual environment to avoid dependency conflicts with other software.
