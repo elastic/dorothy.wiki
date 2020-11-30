@@ -8,7 +8,7 @@
 4. [Logging](https://github.com/elastic/dorothy/wiki/Logging)
 
 # Other Useful Info
-1. Contributing to Dorothy
-2. Questions? Problems? Suggestions?
-3. Elastic Security's Detection Rules
+1. Elastic Security's Free Detection Rules
+2. Contributing to Dorothy
+3. Questions? Problems? Suggestions?
 4. Disclaimer
