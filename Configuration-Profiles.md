@@ -1,5 +1,3 @@
-# Configuration Profiles
-
 - [What are Configuration Profiles?](#what-are-configuration-profiles)
 - [Creating a Configuration Profile](#creating-a-configuration-profile)
 - [Managing Configuration Profiles](#managing-configuration-profiles)
