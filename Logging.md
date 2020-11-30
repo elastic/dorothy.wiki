@@ -5,7 +5,13 @@ Once Dorothy has loaded a configuration profile, you're prompted whether you'd l
 - You'll have an audit trail of what actions were executed using Dorothy against your Okta organization
 - You can compare the actions taken (or modules executed) using Dorothy versus your security team's alerts fired to assess your detection coverage
 
+- [Indexing Dorothy's Logs in Elasticsearch]()
+- [Creating an Index Pattern in Kibana]()
+- [Reviewing Dorothy's Logs in Kibana]()
+
 ## Indexing Dorothy's Logs in Elasticsearch
+
+If you don't have an Elastic Cloud deployment already, you can [sign up for a free trial](https://www.elastic.co/cloud/) (no credit card required).
 
 Answer yes (`y`) when you're prompted to index Dorothy's logs in Elasticsearch.
 
@@ -27,6 +33,8 @@ To review Dorothy's log events in Kibana, you need to create a `dorothy` index p
 For more information on creating an index pattern in Kibana, refer to Elastic's [official documentation](https://www.elastic.co/guide/en/kibana/current/index-patterns.html).
 
 ![Creating a Kibana index pattern for Dorothy](https://user-images.githubusercontent.com/56409778/100674045-c2332080-3321-11eb-82b4-e6b3e92a5353.png)
+
+## Reviewing Dorothy's Logs in Kibana
 
 The screenshot below shows some of Dorothy's log events in Kibana's Discover app. Note that the module that logged the event is included in each event.
 
