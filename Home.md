@@ -1,5 +1,3 @@
-# Dorothy
-
 ![Dorothy](https://github.com/elastic/dorothy/blob/main/.github/images/github-header-dorothy-1500x454.png)
 
 ![Supported Python Versions](https://img.shields.io/badge/Supported%20Python%20Versions-3.7%2B-yellow)
