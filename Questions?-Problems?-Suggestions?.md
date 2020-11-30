@@ -1,1 +1,1 @@
-Reach out in the **#security** channel in [Elastic's Community Slack workspace](https://ela.st/slack) or open an issue in the [GitHub repo](https://github.com/elastic/dorothy).
+If you have a question, problem, or suggestion, please reach out in the **#security** channel in [Elastic's Community Slack workspace](https://ela.st/slack) or open an issue in the [GitHub repo](https://github.com/elastic/dorothy).
