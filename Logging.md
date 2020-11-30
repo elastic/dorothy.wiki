@@ -1,13 +1,15 @@
 Dorothy writes its logs to the location, `~/dorothy/logs/dorothy.log`. You can use this log file to review the actions taken using Dorothy and any verbose informational or error messages that are logged.
 
-Once Dorothy has loaded a configuration profile, you're prompted whether you'd like to index Dorothy's logs in [Elasticsearch](https://www.elastic.co/what-is/elasticsearch). This is useful for a couple of reasons:
+Once Dorothy has loaded a configuration profile, you're prompted whether you'd like to index Dorothy's logs in [Elasticsearch](https://www.elastic.co/what-is/elasticsearch). This can be useful for a couple of reasons:
 
 - You'll have an audit trail of what actions were executed using Dorothy against your Okta organization
 - You can compare the actions taken (or modules executed) using Dorothy versus your security team's alerts fired to assess your detection coverage
 
-- [Indexing Dorothy's Logs in Elasticsearch]()
-- [Creating an Index Pattern in Kibana]()
-- [Reviewing Dorothy's Logs in Kibana]()
+---
+
+- [Indexing Dorothy's Logs in Elasticsearch](#indexing-dorothys-logs-in-elasticsearch)
+- [Creating an Index Pattern in Kibana](#creating-an-index-pattern-in-kibana)
+- [Reviewing Dorothy's Logs in Kibana](#reviewing-dorothys-logs-in-kibana)
 
 ## Indexing Dorothy's Logs in Elasticsearch
 
