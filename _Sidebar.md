@@ -5,10 +5,11 @@
 1. [Installation](https://github.com/elastic/dorothy/wiki/Installation)
 2. [Configuration Profiles](https://github.com/elastic/dorothy/wiki/Configuration-Profiles)
 3. [Using the CLI](https://github.com/elastic/dorothy/wiki/Using-the-CLI)
-4. [Logging](https://github.com/elastic/dorothy/wiki/Logging)
-5. [Using Modules](https://github.com/elastic/dorothy/wiki/Using-Modules)
+4. [Using Modules](https://github.com/elastic/dorothy/wiki/Using-Modules)
+5. [Logging](https://github.com/elastic/dorothy/wiki/Logging)
 
 # Other Useful Info
 1. Contributing to Dorothy
 2. Questions? Problems? Suggestions?
-3. Disclaimer
+3. Elastic Security's Detection Rules
+4. Disclaimer
