@@ -10,5 +10,5 @@
 # Other Useful Info
 1. [Elastic Security's Free Detection Rules](https://github.com/elastic/dorothy/wiki/Elastic-Security's-Free-Detection-Rules)
 2. [Contributing to Dorothy](https://github.com/elastic/dorothy/blob/main/CONTRIBUTING.md)
-3. Questions? Problems? Suggestions?
+3. [Questions? Problems? Suggestions?](https://github.com/elastic/dorothy/wiki/Questions-Problems-Suggestions)
 4. Disclaimer
