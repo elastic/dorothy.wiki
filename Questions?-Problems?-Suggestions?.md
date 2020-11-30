@@ -1,0 +1,1 @@
+Reach out in the **#security** channel in [Elastic's Community Slack workspace](https://ela.st/slack) or open an issue in this repo.
