@@ -1,4 +1,4 @@
-![Dorothy](https://github.com/elastic/dorothy/blob/main/.github/images/github-header-dorothy-1500x454.png)
+![Dorothy](https://github.com/elastic/dorothy/blob/main/.github/images/github-header-dorothy-moo-1500x454.png)
 
 ![Supported Python Versions](https://img.shields.io/badge/Supported%20Python%20Versions-3.7%2B-yellow)
 [![Unit Tests](https://github.com/elastic/dorothy/workflows/Unit%20Tests/badge.svg)](https://github.com/elastic/dorothy/actions)
