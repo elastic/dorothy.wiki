@@ -71,6 +71,8 @@ dorothy > list-modules
 
 ## Using Modules
 
+![Using Dorothy's modules](https://github.com/elastic/dorothy/blob/main/.github/images/persistence.gif)
+
 ### Loading a Module
 
 To load a module, navigate to the relevant sub-menu (ATT&CK tactic) and enter the name of the module. E.g. To use the `create-admin-user` module, navigate to the `persistence` menu and then enter `create-admin-user`.
