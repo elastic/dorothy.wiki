@@ -12,3 +12,5 @@ Dorothy is a tool to help security teams test their monitoring and detection cap
 [Elastic Security's](https://www.elastic.co/security) free detection rules for Okta can be found in our [detection-rules](https://github.com/elastic/detection-rules) repo. You can read [this blog post](https://www.elastic.co/blog/cloud-monitoring-and-detection-with-elastic-security) to learn more about how Elastic Security helps with cloud monitoring and detection.
 
 Dorothy can change the configuration of your Okta environment. Consider using Dorothy in a test environment to avoid any risk of impacting your production environment.
+
+![Dorothy's whoami and list-modules commands](https://github.com/elastic/dorothy/blob/main/.github/images/whoami.gif)
