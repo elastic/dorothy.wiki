@@ -1,8 +1,9 @@
+- [Requesting an Okta developer account (optional)](#how-to-request-an-okta-developer-account-optional)
 - [What are Configuration Profiles?](#what-are-configuration-profiles)
 - [Creating a Configuration Profile](#creating-a-configuration-profile)
 - [Managing Configuration Profiles](#managing-configuration-profiles)
 
-## How to request an Okta developer account (optional)
+## Requesting an Okta developer account (optional)
 
 If you don't have an Okta organization that you can execute tests in using Dorothy, you can request a free Okta developer account [here](https://www.okta.com/developer/signup).
 
