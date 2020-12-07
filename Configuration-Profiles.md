@@ -1,4 +1,4 @@
-- [Requesting an Okta developer account (optional)](#how-to-request-an-okta-developer-account-optional)
+- [Requesting an Okta developer account (optional)](#requesting-an-okta-developer-account-optional)
 - [What are Configuration Profiles?](#what-are-configuration-profiles)
 - [Creating a Configuration Profile](#creating-a-configuration-profile)
 - [Managing Configuration Profiles](#managing-configuration-profiles)
