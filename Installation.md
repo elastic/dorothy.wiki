@@ -14,7 +14,6 @@ $ source .venv/bin/activate
 
 # Install the package from PyPI
 (.venv) $ pip install dorothy
-(.venv) $ pip install dorothy
 Collecting dorothy
   Downloading dorothy-0.2.1-py3-none-any.whl (77 kB)
      |████████████████████████████████| 77 kB 1.9 MB/s
